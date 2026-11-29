@@ -8,4 +8,10 @@ services:
       - "22023:22023/tcp"
       - "22023:22023/udp"
     environment:
-      - IMPOSTOR_Server__PublicIp=127.0.0.1
+      IMPOSTOR_Server__PublicIp: "IP_PUBBLICO"
+      IMPOSTOR_Server__ListenIp: "0.0.0.0"
+      IMPOSTOR_Server__ListenPort: "22023"
+      IMPOSTOR_Server__PublicPort: "22023"
+      IMPOSTOR_HttpServer__Enabled: "true"
+      IMPOSTOR_HttpServer__ListenIp: "0.0.0.0"
+      IMPOSTOR_HttpServer__ListenPort: "22023"
