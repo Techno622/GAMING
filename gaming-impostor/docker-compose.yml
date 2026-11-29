@@ -1,17 +1,27 @@
+version: "3.7"
 
 services:
-  impostor:
+  app_proxy:
+    environment:
+      APP_HOST: gaming-impostor_server_1
+      APP_PORT: 22023
+
+  server:
     image: aeonlucid/impostor:nightly
-    container_name: gaming-impostor
     restart: unless-stopped
+    init: true
+    stop_grace_period: 30s
+
     ports:
       - "22023:22023/tcp"
       - "22023:22023/udp"
+
     environment:
-      IMPOSTOR_Server__PublicIp: "IP_PUBBLICO"
+      IMPOSTOR_Server__PublicIp: "YOUR_PUBLIC_IP"
+      IMPOSTOR_Server__PublicPort: "22023"
       IMPOSTOR_Server__ListenIp: "0.0.0.0"
       IMPOSTOR_Server__ListenPort: "22023"
-      IMPOSTOR_Server__PublicPort: "22023"
+
       IMPOSTOR_HttpServer__Enabled: "true"
       IMPOSTOR_HttpServer__ListenIp: "0.0.0.0"
       IMPOSTOR_HttpServer__ListenPort: "22023"
