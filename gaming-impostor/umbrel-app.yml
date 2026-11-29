@@ -1,13 +1,28 @@
 manifestVersion: 1
 id: gaming-impostor
-name: Impostor
-tagline: Among Us private server
-icon: https://raw.githubusercontent.com/Impostor/Impostor/master/docs/logo.png
 category: networking
+
+name: Impostor
 version: "1.0.0"
-port: 22023
-description: Private Among Us server powered by Impostor.
+tagline: Host your own Among Us server
+
+description: >-
+  Host a private Among Us server using Impostor.
+  Supports custom server configuration and plugins.
+  Uses TCP and UDP port 22023.
+
 developer: Impostor
 website: https://impostor.github.io/
+
+dependencies: []
+repo: https://github.com/Impostor/Impostor
+support: https://github.com/Impostor/Impostor/issues
+
+port: 22023
+gallery: []
+path: ""
+
 submitter: Techno622
 submission: https://github.com/Techno622/GAMING
+
+releaseNotes: ""
