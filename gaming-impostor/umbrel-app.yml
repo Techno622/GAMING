@@ -1,1 +1,13 @@
 manifestVersion: 1
+id: gaming-impostor
+name: Impostor
+tagline: Among Us private server
+icon: https://raw.githubusercontent.com/Impostor/Impostor/master/docs/logo.png
+category: Gaming
+version: "1.0.0"
+port: 22023
+description: Private Among Us server powered by Impostor.
+developer: Impostor
+website: https://impostor.github.io/
+submitter: Techno622
+submission: https://github.com/Techno622/GAMING
