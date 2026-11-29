@@ -1,0 +1,11 @@
+
+services:
+  impostor:
+    image: aeonlucid/impostor:nightly
+    container_name: gaming-impostor
+    restart: unless-stopped
+    ports:
+      - "22023:22023/tcp"
+      - "22023:22023/udp"
+    environment:
+      - IMPOSTOR_Server__PublicIp=127.0.0.1
